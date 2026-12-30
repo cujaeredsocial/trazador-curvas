@@ -5,10 +5,10 @@ on:
       - main
       - master
   workflow_dispatch:
-
+ 
 permissions:
   contents: read
-
+ 
 jobs:
   build-android-apk:
     runs-on: ubuntu-latest
