@@ -1,8 +1,8 @@
 import threading
 import flet as ft
 
-from historial import MAX_HISTORIAL, cargar_historial, guardar_historial
-from logica import analizar_curva, crear_trazador
+from HISTORIAL.historial import MAX_HISTORIAL, cargar_historial, guardar_historial
+from Logica import analizar_curva, crear_trazador
 from ui.componentes import crear_btn_toggle_teclado, crear_indicador, crear_visor
 from ui.grafica import alto_para, crear_modulo_grafica
 from ui.pestanas import (
